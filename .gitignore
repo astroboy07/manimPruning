@@ -1,0 +1,10 @@
+# Manim output
+media/
+
+# Python virtual environment
+.manim_pruning/
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
